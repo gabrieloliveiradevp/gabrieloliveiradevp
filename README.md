@@ -9,17 +9,15 @@
 
 
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
-  <img width="48" height="48" src="https://api.iconify.design/logos:html-5.svg" alt="HTML">
-  <img width="48" height="48" src="https://api.iconify.design/logos:css-3.svg" alt="CSS">
-  <img width="48" height="48" src="https://api.iconify.design/logos:javascript.svg" alt="JavaScript">
-  <img width="48" height="48" src="https://api.iconify.design/logos:python.svg" alt="Python">
-  <img width="48" height="48" src="https://api.iconify.design/logos:php.svg" alt="PHP">
-  <img width="48" height="48" src="https://api.iconify.design/logos:laravel.svg" alt="Laravel">
-  <img width="48" height="48" src="https://api.iconify.design/logos:wordpress-icon.svg" alt="WordPress">
-  <img width="48" height="48" src="https://api.iconify.design/logos:linux-tux.svg" alt="Linux">
-  <img width="48" height="48" src="https://api.iconify.design/logos:git-icon.svg" alt="Git">
+
+<div style="display: inline-block;">
+  <img width="48" height="48" src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML5">
+  <img width="48" height="48" src="https://cdn.simpleicons.org/css/1572B6" alt="CSS3">
+  <img width="48" height="48" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript">
+  <img width="48" height="48" src="https://cdn.simpleicons.org/python/3776AB" alt="Python">
+  <img width="48" height="48" src="https://cdn.simpleicons.org/php/777BB4" alt="PHP">
+  <img width="48" height="48" src="https://cdn.simpleicons.org/laravel/FF2D20" alt="Laravel">
+  <img width="48" height="48" src="https://cdn.simpleicons.org/wordpress/21759B" alt="WordPress">
+  <img width="48" height="48" src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux">
+  <img width="48" height="48" src="https://cdn.simpleicons.org/git/F05032" alt="Git">
 </div>
-
-
-
